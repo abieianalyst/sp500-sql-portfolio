@@ -38,9 +38,3 @@ Analysis of 2.7 million rows of S&P 500 stock market data (2000–2026) in Postg
 - Add monthly and yearly trends, joins, query optimization and business insights
 - Add Python for visualization and further analysis
 - Build a dashboard of the key insights
-
-## About me
-
-I'm Abiei Madol, an Economics and Mathematics major with a Finance minor at Whitman College, graduating in May 2027. I'm looking for data analyst, business analyst and business intelligence roles.
-
-[LinkedIn](https://www.linkedin.com/in/abiei-madol/) | [Tableau](https://public.tableau.com/app/profile/abiei.madol)
